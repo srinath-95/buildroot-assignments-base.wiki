@@ -1,6 +1,7 @@
 # Devices
 
 ## I2C
+
 ### Enable I2C using post_image.sh
  Include the post_image.sh script in the base_external and add the below code snippet to the post-image.sh inside the case 
  structure. 
@@ -24,6 +25,8 @@
  If you can see the above change in config.txt then try copying the config.txt to base_external ( with 
  dtparam=i2c_arm=on), 
  and build
+
+## SPI
 
 ### Enable SPI using post-image.sh
  Include the post_image.sh script in the base_external and add the below code snippet to the post-image.sh inside the case  
